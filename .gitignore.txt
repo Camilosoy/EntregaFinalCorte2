@@ -1,0 +1,58 @@
+# ====================================================
+# Unity generated files and folders
+# ====================================================
+
+# Directorios de compilación y caché (CRÍTICO: Nunca subir)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[L]ogs/
+
+# Carpetas de caché de la base de datos y de herramientas
+/Assets/AssetStoreTools/
+/Assets/ShaderCache/
+/Assets/StreamingAssets.meta
+
+# ====================================================
+# Archivos de Solución e IDEs
+# ====================================================
+
+# Archivos de Visual Studio, Rider y otros IDEs
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+
+# Configuración de usuario de Unity (específica de la máquina local)
+/[U]serSettings/
+
+# ====================================================
+# Archivos específicos de sistemas operativos
+# ====================================================
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# ====================================================
+# Packages y UPM
+# ====================================================
+
+# Ignorar la carpeta Packages (el contenido ya está en manifest.json)
+# /Packages/
+
+# Se recomienda mantener estos dos para gestionar las dependencias del UPM:
+# /Packages/manifest.json
+# /Packages/packages-lock.json
